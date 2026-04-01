@@ -1,0 +1,2 @@
+#!/bin/bash
+mv /tmp/fatma2  /tmp/fatma_directory
